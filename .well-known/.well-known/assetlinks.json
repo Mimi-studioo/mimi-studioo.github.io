@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.mimistudioo.zamzam",
+    "sha256_cert_fingerprints": ["DF:0F:10:AE:9F:4C:9A:5E:48:04:EC:09:4C:92:28:4F:A9:A0:17:17:0D:AB:D1:2E:47:DD:CE:13:BC:02:44:14"]
+  }
+}]
